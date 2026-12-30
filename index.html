@@ -79,6 +79,43 @@ nav a.on{color:#1b1014;font-weight:700}
 nav a:active,#turner .btn:active{transform:scale(.88)}
 #pill{position:absolute;z-index:0;top:5px;bottom:5px;left:0;width:0;border-radius:30px;background:var(--red);transition:left .5s cubic-bezier(.3,1.5,.5,1),width .5s,opacity .3s}
 @media (prefers-reduced-motion:reduce){#pill,nav a{transition:none}}
+/* desktop and laptop */
+@media (min-width:900px) and (orientation:landscape){
+#book>section{max-width:1160px;padding:24px 48px}
+#book>.hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);column-gap:40px;align-content:safe center;justify-items:start;text-align:left}
+.hero>*{grid-column:1}
+.hero .big{font-size:min(11vw,22vh,160px)}
+.hero .photo{grid-column:2;grid-row:1/span 5;place-self:center;margin:0;width:min(100%,340px,48vh)}
+.hero h1{font-size:clamp(30px,6vh,48px);margin-top:2vh}
+#book>.hero>.chips{justify-content:flex-start!important}
+h2{font-size:clamp(40px,8vh,68px);margin-bottom:2vh}
+#book h3{margin-top:0!important}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#about .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{padding:14px 18px}
+.card h3{font-size:21px}
+#book>#contact{align-items:center}
+#contact>div{width:min(100%,640px)}
+#contact .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#contact>div{margin-top:2vh!important}
+#contact footer{margin-top:2vh;font-size:min(9vh,90px)}
+}
+/* phone browser in "Desktop site" mode */
+@media (min-width:900px) and (orientation:portrait){
+body{font-size:25px}
+nav{font-size:25px;gap:36px;padding:14px 32px}
+#book{inset:100px 16px 120px}
+#book>section{padding:40px}
+.hero .big{font-size:200px}
+.hero .photo{width:480px;margin-top:-60px}
+h1{font-size:68px}
+h2{font-size:96px}
+#book h3{font-size:40px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.btn,#turner .btn,#contact>.btn{font-size:28px!important;padding:18px 40px}
+#contact>.btn{width:460px}
+.time b{font-size:50px}
+}
 </style>
 </head>
 <body>
